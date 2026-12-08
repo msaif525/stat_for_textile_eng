@@ -162,6 +162,22 @@ $$z_0=\frac{\bar x-\mu_0}{\sigma /\sqrt n}$$
 
 : P-value for $z$-statistic
 
+::: callout-note
+## P-value for z-statistic
+
+Consider the following Alternative hypotheses along with $z_0$-values:
+
+1\) $H_1: \mu>1115$ ; $z_0=1.85$ . **Compute** $p$-value.
+
+2\) $H_1: \mu<5899$ ; $z_0=-2.14$ . **Compute** $p$-value.
+
+3\) $H_1: \mu<7$ ; $z_0=1.14$ . **Compute** $p$-value.
+
+4\) $H_1: \mu\ne 79$ ; $z_0=1.42$ . **Compute** $p$-value.
+
+5\) $H_1: \mu\ne 9998$ ; $z_0=-2.21$ . **Compute** $p$-value.
+:::
+
 **Problem 6.1:** A new concrete mix is being designed to provide adequate compressive strength for concrete blocks. The specification for a particular application calls for the blocks to have a mean compressive strength $\mu$ greater than 1350 kPa. A sample of 100 blocks is produced and tested. Their mean compressive strength is 1356 kPa .Assume population standard deviation is 70 kPa (known).
 
 \(a\) **Reframe**/ **formulate**/ state the hypothesis.
