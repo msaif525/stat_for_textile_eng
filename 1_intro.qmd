@@ -485,13 +485,10 @@ Box plots are very useful in graphical comparisons among data sets because they 
 
 **Example:** Two catalysts are being analyzed to determine how they affect the mean yield of a chemical process. Specifically, catalyst 1 is currently used; but catalyst 2 is acceptable. Because catalyst 2 is cheaper, it should be adopted, if it does not change the process yield. A test is run in the pilot plant and results in the data shown below [@montgomery2014, page 384].
 
-+--------------------+-------+-------+-------+-------+-------+-------+-------+-------+
-| Observation Number | 1     | 2     | 3     | 4     | 5     | 6     | 7     | 8     |
-+:===================+:=====:+:=====:+:=====:+:=====:+:=====:+:=====:+:=====:+:=====:+
+| Observation Number |   1   |   2   |   3   |   4   |   5   |   6   |   7   |   8   |
+|:-------------------|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | **Catalyst 1**     | 91.50 | 94.18 | 92.18 | 95.39 | 91.79 | 89.07 | 94.72 | 89.21 |
-+--------------------+-------+-------+-------+-------+-------+-------+-------+-------+
 | **Catalyst 2**     | 89.19 | 90.95 | 90.46 | 93.21 | 97.19 | 97.04 | 91.07 | 92.75 |
-+--------------------+-------+-------+-------+-------+-------+-------+-------+-------+
 
 : Performance Values for Catalyst 1 and Catalyst 2
 
